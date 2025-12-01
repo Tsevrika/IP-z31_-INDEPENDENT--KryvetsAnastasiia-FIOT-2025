@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самостійна робота №1 – Kryvets Anastasiia</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            margin-top: 40px;
+            color: #333;
+            border-left: 4px solid #666;
+            padding-left: 10px;
+        }
+        .example-box {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: 0 0 6px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        img {
+            border-radius: 6px;
+            max-width: 300px;
+        }
+        form input, form button {
+            padding: 6px 10px;
+            margin-top: 5px;
+        }
+        form button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Самостійна робота №1<br>Kryvets Anastasiia, ІП-з31</h1>
+
+<h2>1. Таблиця</h2>
+<p>Нижче наведено приклад HTML-таблиці, яка відображає структуровані дані.</p>
+
+<div class="example-box">
+    <table>
+        <tr>
+            <th>№</th>
+            <th>Назва товару</th>
+            <th>Кількість</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Молоко</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Хліб</td>
+            <td>2</td>
+        </tr>
+    </table>
+</div>
+
+<h3>Теорія:</h3>
+<p>
+Таблиці в HTML створюються за допомогою тегу <b>&lt;table&gt;</b>.  
+Окремий рядок таблиці позначається тегом <b>&lt;tr&gt;</b>.  
+Клітинки таблиці створюються тегом <b>&lt;td&gt;</b>.  
+Заголовки стовпців позначаються тегом <b>&lt;th&gt;</b>, і текст у них автоматично відображається жирним та по центру.  
+Таблиці використовують для відображення інформації у вигляді рядків і колонок.
+</p>
+
+<h2>2. Робота із зображенням</h2>
+<p>Зображення додаються за допомогою тегу &lt;img&gt;.</p>
+
+<div class="example-box">
+    <img src="images.jpg" alt="Shopping bags">
+</div>
+
+<h3>Теорія:</h3>
+<p>
+Тег <b>&lt;img&gt;</b> використовується для вставки зображень на веб-сторінку.  
+Атрибут <b>src</b> містить шлях до файлу зображення, а <b>alt</b> — опис, який показується, якщо картинка не завантажилася.  
+За потреби можна вказати <b>width</b> і <b>height</b> для зміни розміру зображення.
+</p>
+
+<h2>3. Списки</h2>
+<p>У HTML є марковані та нумеровані списки.</p>
+
+<div class="example-box">
+    <b>Маркований список:</b>
+    <ul>
+        <li>Молоко</li>
+        <li>Хліб</li>
+        <li>Яблука</li>
+    </ul>
+
+    <b>Нумерований список:</b>
+    <ol>
+        <li>Піти в магазин</li>
+        <li>Купити продукти</li>
+        <li>Повернутися додому</li>
+    </ol>
+</div>
+
+<h3>Теорія:</h3>
+<p>
+Маркований список створюється тегом <b>&lt;ul&gt;</b>, нумерований — тегом <b>&lt;ol&gt;</b>.  
+Окремий пункт списку позначається тегом <b>&lt;li&gt;</b>.  
+Списки використовуються для структурування інформації: перелічення пунктів, інструкцій або елементів.
+</p>
+
+<h2>4. Посилання</h2>
+<p>Гіперпосилання дозволяють переходити між сторінками та сайтами.</p>
+
+<div class="example-box">
+    <a href="https://google.com" target="_blank">Відкрити Google</a>
+</div>
+
+<h3>Теорія:</h3>
+<p>
+Посилання створюються за допомогою тегу <b>&lt;a&gt;</b>.  
+Атрибут <b>href</b> містить адресу переходу.  
+Атрибут <b>target="_blank"</b> відкриває посилання у новій вкладці.  
+Теги посилань використовуються для навігації сайтом.
+</p>
+
+<h2>5. Форма</h2>
+<p>Форми дозволяють користувачу вводити та надсилати дані.</p>
+
+<div class="example-box">
+    <form>
+        <label>Назва товару:</label><br>
+        <input type="text" placeholder="Молоко"><br><br>
+
+        <label>Кількість:</label><br>
+        <input type="number" placeholder="1"><br><br>
+
+        <button>Відправити</button>
+    </form>
+</div>
+
+<h3>Теорія:</h3>
+<p>
+Форма створюється тегом <b>&lt;form&gt;</b>.  
+Поле введення тексту визначається тегом <b>&lt;input type="text"&gt;</b>, числове поле — <b>&lt;input type="number"&gt;</b>.  
+Кнопка надсилання створюється тегом <b>&lt;button&gt;</b>.  
+Форми використовуються для введення інформації: пошуку, реєстрацій, замовлень тощо.
+</p>
+
+</body>
+</html>
